@@ -10,6 +10,24 @@
 
 ---
 
+## 🔌 Portabilidad y configuración automática por hardware
+
+Esta build es **portátil y autoconfigurante**: el launcher (`vodka-launcher.exe`) verifica el dispositivo en el que se ejecuta y ajusta automáticamente los parámetros gráficos según la **VRAM detectada**, sin necesidad de editar archivos ni tocar configuraciones avanzadas.
+
+| VRAM detectada | Perfil aplicado | Resolución | Upscaler | Frame Generation | Ray Tracing | Límite FPS |
+|----------------|-----------------|------------|----------|------------------|-------------|------------|
+| **≤ 4 GB** | 4 GB (seguro) | 1280×720 | FSR / DLSS Rendimiento | OFF | OFF | 30 |
+| **≤ 6 GB** | 6 GB | 1920×1080 | DLSS Calidad | OFF | ON | 60 |
+| **≤ 8 GB** | 8 GB | 1920×1080 | DLSS Calidad | 2× | ON | 60 |
+| **≤ 12 GB** | 12 GB+ | 2560×1440 | DLSS Calidad | 2× | ON | 60 |
+| **Desconocida** | 4 GB (conservador) | 1280×720 | FSR / DLSS Rendimiento | OFF | OFF | 30 |
+
+El perfil se puede cambiar en cualquier momento desde **Settings → Graphics → VRAM profile** (auto / 4 GB / 6 GB / 8 GB / 12 GB+ / custom). También está disponible el botón **Restore safe values**, que forza Frame Generation y Ray Reconstruction a **OFF** cuando la VRAM es de 4 GB o menos, protegiendo la estabilidad en tarjetas con memoria limitada.
+
+> 💡 **Nota:** Los archivos de configuración (`settings.ini` y `launch-rtx3050-4gb.ps1`) ya vienen precargados con el perfil RTX 3050 4 GB, pero el launcher los sobrescribirá con el perfil óptimo detectado para tu hardware al iniciar.
+
+---
+
 ## 🚀 Mejoras aplicadas en esta build
 
 ### 🎨 Branding VODKA x MONSTER
