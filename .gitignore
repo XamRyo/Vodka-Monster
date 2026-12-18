@@ -1,0 +1,56 @@
+# ============================================================================
+# VODKA x MONSTER — .gitignore (raíz del proyecto)
+# ============================================================================
+
+# Carpetas de distribución de binarios (no se suben a git, van en Releases)
+/VODKA-MONSTER/
+/VODKA-MONSTER-COMPLETO/
+
+# Código fuente: ignorar build outputs
+/vodka-monster-main/target/
+/vodka-monster-main/dist/
+/vodka-monster-main/Run-Bench.ps1
+/vodka-monster-main/node_modules/
+/vodka-monster-main/apps/launcher/src-tauri/target/
+/vodka-monster-main/apps/launcher/dist/
+/vodka-monster-main/launcher/src-tauri/target/
+/vodka-monster-main/launcher/dist/
+
+# Archivos temporales y de build
+*.log
+*.part
+*.zip
+*.dll
+*.exe
+*.pdb
+*.dmp
+*.mdmp
+*.rpf
+*.xvd
+*.xs
+
+# Datos locales y runtime descargados
+/vodka-monster-main/D3D12/
+/vodka-monster-main/dlss/
+/vodka-monster-main/fsr/
+/vodka-monster-main/streamline/
+/vodka-monster-main/sdl3-license.txt
+/.cache/
+/cache/
+/data/
+/dumps/
+/game/
+/logs/
+/saves/
+/storage/
+
+# Capturas privadas de desarrollador
+*.vkr
+*.vkt
+*.vkt.*.partial
+/replay-output/
+
+# OS
+.DS_Store
+Thumbs.db
+*.tmp
